@@ -1,0 +1,1 @@
+This wiki will serve as somewhat of a public blog of tips and tricks to operating Hytale servers. Additionally, any issues that I find I will make pages for with included remediations. A list of them can be found below:
